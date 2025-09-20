@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drawing Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 Drawing Canvas</h1>
+
+    <div class="toolbar">
+      <label>Color: <input type="color" id="colorPicker" value="#1f2937"></label>
+      <label>Brush: <input type="range" id="brushSize" min="1" max="60" value="6"></label>
+      <button id="eraserBtn" title="Toggle Eraser">🧽 Eraser</button>
+      <button id="clearBtn" title="Clear Canvas">Clear</button>
+      <button id="downloadBtn" title="Download PNG">Download</button>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="drawCanvas"></canvas>
+    </div>
+
+    <p class="hint">Draw with mouse (or touch). Change color and brush size. Click Clear to start over.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
